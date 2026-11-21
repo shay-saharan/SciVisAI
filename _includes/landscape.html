@@ -1,6 +1,7 @@
 {%- assign ls = site.data.landscape -%}
 {%- assign ls_stops = ls.stops | sort: "number" -%}
-<section class="ls is-home" id="landscape" data-landscape data-base="{{ '' | relative_url }}" aria-label="Interactive landscape map" hidden>
+<!-- <section class="ls is-home" id="landscape" data-landscape data-base="{{ '' | relative_url }}" aria-label="Interactive landscape map" hidden> -->
+<section class="ls is-home" id="landscape" data-landscape data-base="{{ site.baseurl }}" aria-label="Interactive landscape map" hidden>
 <div class="ls-map">
 <div class="ls-stage" style="aspect-ratio: {{ ls.map.width }} / {{ ls.map.height }};">
 <img class="ls-image" src="{{ ls.map.image | relative_url }}" width="{{ ls.map.width }}" height="{{ ls.map.height }}" alt="{{ ls.map.alt | escape }}" draggable="false">
@@ -25,4 +26,4 @@
 </aside>
 <script type="application/json" id="landscape-data">{{ ls | jsonify }}</script>
 </section>
-<script src="{{ '/Assets/js/landscape.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/landscape.js' | relative_url }}" defer></script>

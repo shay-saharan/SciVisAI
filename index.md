@@ -60,8 +60,12 @@ The interactive below maps some of the key considerations shaping AI in scientif
 </details>
 
 <div style="display: flex; align-items: center; gap: 1.5rem; border: 1px solid #d5e5e0; border-radius: 12px; padding: 1.25rem; margin: 1.5rem 0; width: 100%; box-sizing: border-box; background-color: #E6F4EE;">
-<img src="{{ '/Assets/postericon.png' | relative_url }}" alt="" aria-hidden="true" style="flex: 0 0 7rem; width: 7rem; height: 7rem; border-radius: 50%; object-fit: cover;">
-<div><strong style="font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">Downloadable Poster</strong><br>Download a high-resolution version of the landscape map.<br><a class="btn text-delta landscape-download" href="{{ '/Assets/hotspots_map/AI_landscape.png' | relative_url }}" download>Download</a></div>
+<!-- <img src="{{ '/Assets/postericon.png' | relative_url }}" alt="" aria-hidden="true" style="flex: 0 0 7rem; width: 7rem; height: 7rem; border-radius: 50%; object-fit: cover;"> -->
+<img src="{{ '/assets/postericon.png' | relative_url }}" alt="" aria-hidden="true" style="flex: 0 0 7rem; width: 7rem; height: 7rem; border-radius: 50%; object-fit: cover;">
+<!-- <div><strong style="font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">Downloadable Poster</strong><br>Download a high-resolution version of the landscape map.<br><a class="btn text-delta landscape-download" href="{{ '/Assets/hotspots_map/AI_landscape.png' | relative_url }}" download>Download</a></div>
+</div>
+ -->
+ <div><strong style="font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">Downloadable Poster</strong><br>Download a high-resolution version of the landscape map.<br><a class="btn text-delta landscape-download" href="{{ '/assets/hotspots_map/AI_landscape.png' | relative_url }}" download>Download</a></div>
 </div>
 
 ## Beyond Individual Considerations
