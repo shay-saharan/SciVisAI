@@ -25,7 +25,7 @@ This resource provides information and materials to support the integration of A
 ## Why This Matters Now
 AI tools are already reshaping scientific and medical visualization workflows. Practitioners are experimenting with generative tools. Publishers are establishing new disclosure requirements. Institutions are developing policies around AI attribution and use. And many of the software tools we use every day now have AI features built into them.
 
-Whether you’re skeptical about AI or enthusiastically experimenting, these developments raise questions that are difficult to navigate in isolation. We need space for open dialogue, critical reflection, and collaboration across our community. SciVisAI is one way to help create that space.
+Whether you’re skeptical about AI or enthusiastically experimenting, these developments raise questions that are difficult to navigate in isolation. We need space to openly discuss, critically reflect, and collaborate across our community. SciVisAI is one such space.
 
 ## How Should We Be Thinking About AI in Our Field?
 
@@ -35,7 +35,7 @@ There isn’t one answer. The decisions we make about AI are shaped by many inte
 
 ### Explore the Landscape
 
-The interactive below maps some of the key considerations shaping AI in scientific and medical visualization. Explore the different areas, follow the connections between them, and consider how these questions might influence your own practice. There are no simple answers or universal rules. The aim is to make the landscape easier to navigate, surface important tensions, and encourage more informed conversations about the choices we make.
+The interactive landscape below maps some of the key considerations shaping AI in scientific and medical visualization. Explore the different areas, follow the connections between them, and consider how these questions might influence your own practice. There are no simple answers or universal rules. The aim is to make the landscape easier to navigate, surface important tensions, and encourage more informed conversations about the choices we make.
 
 {% include landscape.html %}
 
@@ -72,7 +72,7 @@ For example, does making image production faster necessarily make it better? Wha
 
 It is also important to recognize that AI is not a single, uniform technology. Different systems are developed using different datasets, methods, and infrastructures, and have different implications for copyright, labour, privacy, and the environment. The consequences of using AI depend not only on what we do with these tools, but also on how they are built and who benefits from them.
 
-AI technology is developing rapidly, and its longer-term implications remain uncertain. Some questions will evolve as the technology does; others, concerning scientific accuracy, human judgment, authorship, and responsibility, will remain central to our work. We believe there will continue to be an important role for human scientific communicators. How that role evolves, however, is something we have an opportunity to shape together.
+AI technology is developing rapidly, and its longer-term implications remain uncertain. Some questions will evolve as the technology does; others, concerning scientific accuracy, human judgment, authorship, and responsibility, will remain central to our work. We believe that human scientific communicators will continue to have an important role. How that role evolves, however, is something we have an opportunity to shape together.
 
 SciVisAI is an evolving resource and an ongoing community effort. We invite practitioners, educators, students, and researchers to explore, question, contribute, and help shape the conversation.
 
@@ -88,20 +88,22 @@ Collaborators: Grace Gibson, Joseph Henein, Emily Huang, Sania Khurshid, Winter 
 
 <img src="Logo_BMC.png" alt="Biomedical Communications, University of Toronto logo" style="width: 100%; max-width: 250px; height: auto;">
 
-## Information Hierarchy
-
-- [Foundations](foundations/)
-- [Responsible Use](responsible-use/)
-- [AI in Practice](ai-in-practice/)
-- [Technology Guides](technology-guides/)
-- [How to Contribute](how-to-contribute/)
-
 ## How to Use This Resource
 
-This site is organized to support different entry points into AI for scientific and medical visualization.
+This site is organized to support different entry points into AI for scientific and medical visualization. You don't need to read it in order. Some visitors arrive with a specific question about copyright or a tool they're testing, while others want a broader grounding before deciding whether AI belongs in their practice at all. Sections build on one another, but each page is written to stand on its own, with links to related topics where the issues overlap.
 
-### Suggested Paths
+Some sections are still under construction (marked 🚧) and will be added over time.
 
-- Start with [Understanding AI](foundations/understanding-ai/) for foundational concepts.
-- Visit [Technology Guides](technology-guides/) for practical setup and workflows.
-- Review [Responsible Use](responsible-use/) before production use.
+### Sharing and Reusing Content From This Site
+
+We want these materials to be used in classrooms, studios, and community conversations. Different parts of the site carry different permissions, so please check which one applies before you share or adapt something. (For guidance on copyright and AI in your own practice, see the [Copyright page under Responsible Use]({{ '/responsible-use/copyright/' | relative_url }}).)
+
+**Written content.** Text on this site is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). You may share and adapt it for non-commercial purposes, including teaching, with credit to SciVisAI and a link to the original page.
+
+**The landscape map and poster.** The illustrated landscape is © 2026 Emily Huang, created in collaboration with SciVisAI. You may download, print, and display the poster, and include it unaltered in teaching materials, presentations, and non-commercial publications, with credit. Please don't modify, crop, or recolour it, use it commercially, or use it to train AI models without written permission.
+
+Suggested credit: “Navigating AI in Scientific and Medical Visualization,” illustrated by Emily Huang in collaboration with SciVisAI (Biomedical Communications, University of Toronto).
+
+**Other images and case studies.** Images in case studies and contributed articles belong to their creators unless noted otherwise. Each is credited where it appears. Please contact the creator directly about reuse.
+
+Questions or permission requests: [s.saharan@utoronto.ca](mailto:s.saharan@utoronto.ca)

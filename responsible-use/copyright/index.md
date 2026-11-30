@@ -13,7 +13,11 @@ Intellectual property (IP) is a set of legal rights that protect the products of
 
 ## What is Copyright?
 
-Copyright is a form of IP that protects the creators of literary, musical, and artistic works for a limited term (in the US and Canada the term is the creator's life plus 70 years). The limited term is a balance between allowing the author to profit from their work, and the eventual ability for society to freely use and build upon creative outputs.
+Copyright is a form of IP that protects the creators of literary, musical, and artistic works for a limited term (in the US and Canada the term is the creator's life plus 70 years).
+
+<img src="assets/Copyright1.png" style="width: 100%; height: auto;" alt="Illustration of a time capsule marked open in 2026" />
+
+The limited term is a balance between allowing the author to profit from their work, and the eventual ability for society to freely use and build upon creative outputs.
 
 Works for which copyright has expired, or for which copyright was never obtained in the first place (e.g., many government documents, or those works authors have designated as copyright-free), are considered to be in the _public domain_. Public domain works are free to be copied, adapted, and published.
 
@@ -49,9 +53,9 @@ There are two principal ways in which copyright is implicated in AI:
 
 Gen-AI tools are trained by feeding them vast corpora of data in the form of text, images, audio, or other material. Through complex methods (detailed elsewhere on this site), the models "learn" to identify and replicate patterns. In many cases the data used for training is scraped from publicly available sources (e.g., news sources available on the internet, online portfolios, etc.). In some cases, the data has been pirated. Some of this material may be in the public domain (e.g. government data sources, older books), but most is under copyright protection. The creators of these books, images, and music have mostly _not_ been asked for permission, and have not been compensated for the use of their work.
 
-<img src="assets/AI_Inputs_funnel.png" width="400" alt="Model Training" />
-
 This is especially problematic where the outputs of the Gen-AI models may ultimately threaten the **creative livelihood of the original creators**. In response, several lawsuits have been initiated by groups of artists, authors, and publishers to prevent AI companies from using their work without consolation, consent, and compensation.
+
+<img src="assets/Copyright2.png" style="width: 100%; height: auto;" alt="Illustration of an artist and a computer before a judge" />
 
 The **litigation landscape here is changing rapidly**. Some of these lawsuits have been settled: in September of 2025, the AI giant Anthropic agreed to pay \$1.5 billion USD to litigants (Bartz v. Anthropic) whose books had been pirated for training (Brittain, 2026). By contrast, many AI companies and proponents claim that the unauthorized copying of protected works for AI training falls under the _fair use_ exception (or _fair dealing_ in the Canadian context). This is a very active area of litigation, with few decisions. However, one recent case in the US (Thomson Reuters v. ROSS Intelligence) found that copying for AI training did not constitute fair use; it remains to be seen if this is a bellwether decision for other cases.
 
@@ -63,8 +67,6 @@ Who owns the output of a generative-AI model? The answer to that question is not
 
 Where there are both human and machine contributions to a work, the human-authored elements can have copyright protection, while the machine-generated elements cannot.
 
-<img src="assets/AI_Output_hands.png" width="500" alt="Model Training" />
-
 However, in some jurisdictions, such as the UK, copyright legislation is written to expressly allow copyright protection for AI-generated works. AI companies in North America are lobbying for changes to copyright legislation to allow for copyright protection for AI-generated work.
 
 #### COPYRIGHT STATUS OF AI OUTPUT IN CANADA
@@ -75,6 +77,8 @@ To be eligible for copyright protection, the Canadian Copyright Act (Department 
 - an "expression of an idea with an exercise of skill and judgment"
 - fixed in some medium, and
 - authored by a "natural person." (Library of Parliament 2025)
+
+<img src="assets/Copyright3.png" style="width: 100%; height: auto;" alt="Illustration of an artist with labels identifying a natural person, original work, fixed medium, and skill and judgement" />
 
 The **copyrightability of AI outputs in Canada is uncertain**, since AI is not currently addressed in copyright legislation, and at present there are no decided court cases to guide legal interpretation. It is thought, though, that the requirement for skill and judgement and a "natural person" author will prevent AI-generated works that have little human input from obtaining copyright protection. Most experts agree that even the writing of extensive and detailed prompts will not be seen as sufficient control for the granting of copyright. Mixed copyright scenarios are anticipated where, for example, human artists provide a sketch for the AI to render: the visible parts of the human-authored sketch will be eligible for copyright, the AI-rendered elements will not.
 
@@ -90,7 +94,7 @@ The US court case US v. Thaler is similar to the SURYAST case in Canada (noted a
 
 In a more recent case, the US Copyright Office partially reversed their initial refusal to grant copyright protection to an AI-generated work (Fauchoux and Kahn, 2025). Kent Keirsey, CEO of AI company Invoke AI, had used his software to generate the digital artwork "A Single Piece of American Cheese" with AI. The Copyright Office initially rejected the copyright claim, but after the author provided extensive documentation of the highly iterative creation process, they protected the "selection, coordination, and arrangement of material generated by artificial intelligence." However, they expressly disallowed the protection of "2-D artwork, \[and\] AI-generated image components." Some AI advocates see this as vindication, allowing the copyrighting of AI-generated works, but in truth the result is much murkier: **some parts of a work may be copyrighted, and others not**.
 
-<img src="assets/American_Cheese.jpg" width="600" alt="Artwork A Single Piece of American Cheese" />
+<img src="assets/Copyright4.png" style="width: 100%; height: auto;" alt="Illustration of an AI tool generating a skull image from a sketch and anatomical references" />
 
 **References**
 
