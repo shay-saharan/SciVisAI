@@ -7,9 +7,12 @@ name: ""
 # Expand all nav items by default
 nav_expanded: false
 
-# url: https://shay-saharan.github.io
-url: https://bmc.utm.utoronto.ca
-baseurl: /scivisai
+## Comment out the following line before build for bmc.utm server
+url: https://shay-saharan.github.io
+
+### Uncomment the following two lines before build for bmc.utm server
+#url: https://bmc.utm.utoronto.ca
+#baseurl: /scivisai
 
 aux_links:
   # Contribute: /SciVisAI/how-to-contribute/
