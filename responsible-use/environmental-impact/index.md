@@ -1,7 +1,7 @@
 ---
 title: Environmental Impact
 parent: Responsible Use
-nav_order: 5
+nav_order: 2
 layout: default
 ---
 
@@ -27,6 +27,12 @@ The environmental cost of AI spans several interconnected components, one of the
 > **460,000 people in Sub‑Saharan Africa**.”
 > (Aczel et al., 2026)
 
+<img src="assets/Enviro1.png" style="width: 100%; height: auto;" alt="Illustration comparing 60 GWh with GPT-4 training and the annual electricity use of Canadian hospitals and homes" />
+{: .article-illustration }
+
+Illustrated by Winter Kraemer.
+{: .illustration-credit }
+
 Furthermore, the energy required to train these models is predominantly generated from traditional fossil fuels, which remains the most cost effective source of energy in many regions and therefore a major contributor to **AI‑related carbon emissions** (Z. Li et al., 2025).
 
 Moreover, AI training requires **high-performance accelerators** rather than general purpose chips. Unlike Central Processing Units (CPUs), modern AI models depend on specialized hardware such as Graphics Processing Units (GPUs) and Tensor Processing Units (TPUs), which draw significantly more power and generate substantial heat while operating (Aczel et al., 2026). This increased thermal output necessitates intensive cooling systems, with many data centres using water-based methods such as evaporative cooling, where water consumption scales directly with heat output. Given that training keeps GPUs operating at full capacity for prolonged intervals (from weeks to months), **cooling systems must run continuously**, driving substantially higher cumulative water consumption compared to typical non-training operations (Barnett-Itzhaki, 2026). As a result, **water-based cooling can place additional pressure on local water infrastructures**, especially in regions already facing scarcity (P. Li et al., 2025).
@@ -51,6 +57,12 @@ Another environmental concern relates to land use, as data centres are physical 
 
 Assessing the full environmental impact of data centres is difficult, especially with **lack of transparency** by their operators and AI-based companies. Several major firms acknowledge that AI is driving large increases in electricity use, water consumption, and other resource needs, yet very few provide an effective overview that isolates the environmental cost of AI operations especially when the cost is complicated by multiple interconnected factors (De Vries-Gao, 2025). For example, in the case of data centres, current reporting practices only provide broad estimates for total data centre emissions and water use, without identifying how much of that footprint is specifically attributable to AI workloads. This gap exists due to the lack of detailed information centred around how AI systems are being operated or the amount of power these systems consume within individual facilities (De Vries-Gao, 2025). Environmental assessments typically rely on knowing a data centre's location, energy consumption, and characteristics of its local electric grid, hence making transparency in operations key for precise evaluation.
 
+<img src="assets/Enviro3.png" style="width: 100%; height: auto;" alt="Illustration of a resource usage report with information being obscured" />
+{: .article-illustration }
+
+Illustrated by Winter Kraemer.
+{: .illustration-credit }
+
 This challenge is further compounded by the **variation of the environmental impact across regions**. For example, countries dominated by hydropower, such as Brazil, often exhibit significantly lower carbon intensity but substantially higher water and land footprints (Aczel et al., 2026). These differences mean that identical AI workloads can have a vastly different environmental impact depending on where they are run. As a result, without knowing the specific locations of AI operations, researchers cannot accurately determine the true carbon, water, or land impacts associated with large-scale AI systems. Overall, transparency is essential for informing meaningful mitigation strategies and policy development, allowing AI technologies to advance in a responsible and sustainable manner.
 
 
@@ -73,6 +85,12 @@ AI models use specialized hardware (GPUs and TPUs), the production of which carr
 Due to increased device consumption, limited recycling capacity, and short product life cycles, it has been estimated that global **e-waste will increase to 80 million tons by 2030**, outcompeting documented recycling practices by almost five-fold (Christensen, 2025). Due to this increasing demand, the availability of high-performance computing power is constrained, with global chip production being unable to keep up with the pace of consumption across both consumer electronics and AI infrastructure (Lohn et al., 2021). The semiconductor company Nvidia currently supplies the majority of AI accelerators, reporting 37% of its revenue in 2021 from the data centre market, a percentage that is increasing to support large-scale AI workloads (Lohn et al., 2021). The concentrated demand places pressure on manufacturing and hardware turnover and rapidly increases growth of electronic waste.
 
 > By 2030, total e-waste generated by AI infrastructure is estimated to be comparable to annually discarding around **250 Eiffel Towers** (Aczel et al., 2026).
+
+<img src="assets/Enviro2.png" style="width: 100%; height: auto;" alt="Illustration of an Eiffel Tower rising from a pile of electronic waste" />
+{: .article-illustration }
+
+Illustrated by Winter Kraemer.
+{: .illustration-credit }
 
 Metal contamination is a serious concern with much of this e-waste being illicitly exported to countries such as China, Ghana, and India, where unsafe dumping and processing poses severe health risks to surrounding communities (Christensen, 2025). The **seepage of hazardous materials** such as cadmium, mercury, and lead from landfills has impacted all levels of communities. Impacts range from lead poisoning in children, to health issues among workers that burn plastics to recover metal (such as copper), to broader public exposure through contaminated drinking water and the inhalation of toxic fumes (Christensen, 2025). These harms are intensified by unsafe e-waste processing practices, including particles released by the burning of hardware and the use of oxidizing acids to extract valuable metals, processes that contaminate soil, threaten plant and microbial life, and contribute to biomagnification across food chains (Quinto et al., 2025). Ultimately highlighting another key element, the impact of AI is not confined to indirect pressures such as land use or carbon emissions, AI technology also directly **harms human health**, underscoring the socioecological consequences embedded in the lifecycle of AI hardware.
 
@@ -100,7 +118,15 @@ AI systems are rapidly developing; newer, more specialized models are continuall
 
 Model optimization is a major goal for those pursuing sustainable AI. **Pruning** is a technique that removes parameters and thus reduces model size (along with resources for training and inference) leading to lower energy consumption (Tabbakh et al., 2024). Similarly, using efficient algorithms that reduce the complexity of mathematical operations, or the introduction of transfer learning that reuses pre-trained general models. By working over existing models, transfer learning substantially reduces the computational workload and, therefore, energy consumption associated with developing AI systems (Tabbakh et al., 2024). However, these techniques introduce a trade-off in model accuracy, where gains in efficiency sometimes come with reduced predictive accuracy. Developers are therefore required to balance sustainability benefits with acceptable accuracy thresholds.
 
-Given that lower-precision models reduce energy consumption, another technique that could be employed is **quantization**. Similar to model compression, this is a newer method that has been shown to offload the energy cost of AI systems **by up to 50%** without a significant loss in performance (Esho et al., 2026). Simply put, this technique reduces high-precision model parameters into lower-bit formats (i.e., from a 32-bit floating-point to an 8-bit), thereby decreasing the computational and memory requirements during training and inference (Khan et al., 2025). However, while using less-precise numbers does make AI models significantly smaller, it can also introduce small errors and is not suitable for tasks that require very detailed calculations (Khan et al., 2025). Developers therefore need to consider who will use the model and whether the reduced precision will still meet their needs. Overall, this reduction method is a promising approach to lower energy use while still meeting a good standard of performance.
+Given that lower-precision models reduce energy consumption, another technique that could be employed is **quantization**. Similar to model compression, this is a newer method that has been shown to offload the energy cost of AI systems **by up to 50%** without a significant loss in performance (Esho et al., 2026). Simply put, this technique reduces high-precision model parameters into lower-bit formats (i.e., from a 32-bit floating-point to an 8-bit), thereby decreasing the computational and memory requirements during training and inference (Khan et al., 2025).
+
+<img src="assets/Enviro4.png" style="width: 100%; height: auto;" alt="Illustration comparing a detailed tree in a high-precision model format with a simplified tree in a low-precision format" />
+{: .article-illustration }
+
+Illustrated by Winter Kraemer.
+{: .illustration-credit }
+
+However, while using less-precise numbers does make AI models significantly smaller, it can also introduce small errors and is not suitable for tasks that require very detailed calculations (Khan et al., 2025). Developers therefore need to consider who will use the model and whether the reduced precision will still meet their needs. Overall, this reduction method is a promising approach to lower energy use while still meeting a good standard of performance.
 
 
 ### Renewable Energy
@@ -150,6 +176,8 @@ Another change involves prompt engineering. Given the environmental concerns ass
 Author(s): Sania Khurshid
 
 Editor(s): Derek Ng, Shehryar (Shay) Saharan, Nick Woolridge, Sandy Marshall
+
+Illustrator(s): Winter Kraemer
 
 
 ## References
