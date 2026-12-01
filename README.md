@@ -95,6 +95,18 @@ You're free to customize sites that you create with this template, however you l
 
 [Browse our documentation][Just the Docs] to learn more about how to use this theme.
 
+### Article illustration credits
+
+Use the shared classes to place an italic credit close beneath an illustration:
+
+```markdown
+<img src="assets/illustration.png" style="width: 100%; height: auto;" alt="Description of the illustration" />
+{: .article-illustration }
+
+Illustrated by Artist Name.
+{: .illustration-credit }
+```
+
 ## Hosting your docs from an existing project repo
 
 You might want to maintain your docs in an existing project repo. Instead of creating a new repo using the [just-the-docs template](https://github.com/just-the-docs/just-the-docs-template), you can copy the template files into your existing repo and configure the template's Github Actions workflow to build from a `docs` directory. You can clone the template to your local machine or download the `.zip` file to access the files.
