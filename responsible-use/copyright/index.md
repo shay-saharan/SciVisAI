@@ -57,7 +57,7 @@ There are two principal ways in which copyright is implicated in AI:
 
 Gen-AI tools are trained by feeding them vast corpora of data in the form of text, images, audio, or other material. Through complex methods (detailed elsewhere on this site), the models "learn" to identify and replicate patterns. In many cases the data used for training is scraped from publicly available sources (e.g., news sources available on the internet, online portfolios, etc.). In some cases, the data has been pirated. Some of this material may be in the public domain (e.g. government data sources, older books), but most is under copyright protection. The creators of these books, images, and music have mostly _not_ been asked for permission, and have not been compensated for the use of their work.
 
-This is especially problematic where the outputs of the Gen-AI models may ultimately threaten the **creative livelihood of the original creators**. In response, several lawsuits have been initiated by groups of artists, authors, and publishers to prevent AI companies from using their work without consolation, consent, and compensation.
+This is especially problematic where the outputs of the Gen-AI models may ultimately threaten the **creative livelihood of the original creators**. In response, several lawsuits have been initiated by groups of artists, authors, and publishers to prevent AI companies from using their work without consultation, consent, and compensation.
 
 <img src="assets/Copyright2.png" style="width: 100%; height: auto;" alt="Illustration of an artist and a computer before a judge" />
 {: .article-illustration }
@@ -140,6 +140,6 @@ United States Copyright Office. 2025. "Copyright and Artificial Intelligence Par
 
 Yi, David, and Brian Chau. 2025. "Practical commentary for protecting generative AI art." Norton Rose Fullbright. <https://www.nortonrosefulbright.com/en-ca/knowledge/publications/85e0e39d/practical-commentary-for-protecting-generative-ai-art>.
 
-Last edited: 14-November-2026
+Last edited: 07-December-2026
 
 Please report any inaccuracies or suggest updates.
